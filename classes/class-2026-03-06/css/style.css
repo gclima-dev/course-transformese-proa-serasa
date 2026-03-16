@@ -1,0 +1,9 @@
+body {
+    background-color: goldenrod;
+    color: #fff;
+    position: absolute;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}

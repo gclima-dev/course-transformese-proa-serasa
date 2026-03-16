@@ -1,0 +1,11 @@
+// Exercício 06: Escreva um algoritmo que leia as dimensões de um retângulo (base e altura), calcule e escreva a área do retângulo.
+
+alert("Calcular a Área de um Retângulo");
+
+let base = parseFloat(prompt("Informe o valor da base do retângulo: "));
+
+let altura = parseFloat(prompt("Informe o valor da altura do retângulo: "));
+
+let areaRetangulo = (base * altura);
+
+alert(`O valor da área do retângulo de base ${base} e altura ${altura} é: ${areaRetangulo}`);
