@@ -1,0 +1,41 @@
+/* Global configurations */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Defining the page collors and sizes */
+:root {
+    --background-color: #00073b;
+    --text-color: #fff;
+    --title: 2.5rem;
+    --subtitle: 1.8rem;
+}
+
+/* Body style */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+h1 {
+    font-size: var(--title);
+}
+
+h2 {
+    font-size: var(--subtitle);
+}
+
+/* Aligning the page on center */
+.container {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+
+.text {
+    text-align: center;
+    gap: 50px;
+}
