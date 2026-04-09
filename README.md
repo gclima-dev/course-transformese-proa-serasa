@@ -1,8 +1,8 @@
 # Transforme-se (PROA & Serasa Experian) 🚀
 
-> **Note / Nota:** This is a continuous study repository. It does not contain a finished project, but a log of my learning evolution, exercises, and practical experiments. 
+> **Nota / Note:** Este repositório contém os materiais de estudo, exercícios e desafios de lógica concluídos durante o programa Transforme-se. O projeto final (**EducaDin**) encontra-se em seu repositório próprio.
 > 
-> (Este é um repositório de estudos contínuos. Não contém um projeto finalizado, mas um registro da minha evolução, exercícios e experimentos práticos.)
+> (This repository contains the study materials, exercises, and logic challenges completed during the Transforme-se program. The final project (EducaDin) can be found in its own dedicated repository.)
 
 [PT-BR](#português) | [EN](#english)
 
@@ -10,11 +10,15 @@
 
 ## Português
 
-Este repositório funciona como meu "diário de código" durante o curso **Transforme-se**. O objetivo aqui é documentar meu progresso, organizar materiais de aula e centralizar desafios de lógica de programação.
+Este repositório reúne os materiais e o registro da minha evolução durante a formação no programa **Transforme-se**. O foco foi o desenvolvimento de fundamentos sólidos em lógica de programação e tecnologias front-end.
 
 ### 📂 O que você vai encontrar:
-- `classes/`: Códigos desenvolvidos em aula, organizados por data.
-- `assignments/`: Exercícios para fixação, lições de casa e desafios de lógica (incluindo Manzano).
+- `classes/`: Códigos desenvolvidos em aula, organizados por cronograma.
+- `assignments/`: Exercícios de fixação, lições de casa e desafios de lógica (incluindo Manzano).
+
+### 🏆 Projeto Final:
+O resultado prático desta jornada foi o desenvolvimento do **EducaDin**, uma plataforma de educação financeira.
+👉 [Confira o meu repositório do projeto aqui](https://github.com/gclima-me/educadin)
 
 ### 🛠️ Tecnologias e Ferramentas:
 - **Lógica:** JavaScript (ES6+).
@@ -26,11 +30,15 @@ Este repositório funciona como meu "diário de código" durante o curso **Trans
 
 ## English
 
-This repository acts as my "coding journal" during the **Transforme-se** course. My goal is to document my progress, organize class materials, and centralize programming logic challenges.
+This repository gathers the materials and the record of my progress during the **Transforme-se** program. The focus was on developing solid foundations in programming logic and front-end technologies.
 
 ### 📂 What's inside:
-- `classes/`: Code developed during lessons, organized by date.
+- `classes/`: Code developed during lessons, organized by schedule.
 - `assignments/`: Practice exercises, homework, and logic challenges (including Manzano).
+
+### 🏆 Final Project:
+The practical outcome of this journey was the development of **EducaDin**, a financial education platform.
+👉 [Check out my project repository here](https://github.com/gclima-me/educadin)
 
 ### 🛠️ Tech Stack & Tools:
 - **Logic:** JavaScript (ES6+).
@@ -40,4 +48,4 @@ This repository acts as my "coding journal" during the **Transforme-se** course.
 
 ---
 
-**Guilherme Caetano Lima** [GitHub](https://github.com/gclima-dev) | [LinkedIn](https://www.linkedin.com/in/guilherme-caetano-lima/)
+**Guilherme Caetano Lima** [GitHub](https://github.com/gclima-me) | [LinkedIn](https://www.linkedin.com/in/gclima-me/)
