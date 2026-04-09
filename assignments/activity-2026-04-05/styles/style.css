@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: brown;
+    color: white;
+}
+
+.box {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+
+.text {
+    text-align: center;
+    font-size: 3.2rem;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    font-size: 1.2rem;
+    width: 120px;
+    height: 60px;
+    border: none;
+    border-radius: 20px;
+}
